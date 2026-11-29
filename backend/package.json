@@ -1,0 +1,7 @@
+{
+  "name": "vex-chess-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Backend ของ VEX CHESS ONLINE",
+  "scripts": { "test": "node --test test/*.test.js" }
+}
